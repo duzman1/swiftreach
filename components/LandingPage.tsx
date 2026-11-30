@@ -29,6 +29,12 @@ export function LandingPage() {
       </header>
 
       <main className="flex-1 flex flex-col items-center justify-center px-6 max-w-3xl mx-auto w-full text-center py-12">
+        <Link
+          href="/lead-follow-up"
+          className="mb-6 inline-flex items-center gap-2 rounded-full border border-whatsapp/30 bg-whatsapp/10 px-4 py-1.5 text-sm font-medium text-whatsapp-dark hover:bg-whatsapp/15 transition-colors"
+        >
+          New: instant WhatsApp replies to every lead →
+        </Link>
         <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-4">
           WhatsApp Business marketing for small businesses.
         </h1>

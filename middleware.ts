@@ -25,6 +25,7 @@ const isPublicRoute = createRouteMatcher([
   "/privacy",                   // Public legal page — Google OAuth requires it
   "/data-deletion",             // Public legal page — Meta App Review requires it
   "/developers",                // Public API documentation
+  "/lead-follow-up",            // Public marketing page (instant WhatsApp lead replies)
   // SEO infrastructure. Without these Google/Bing crawlers get 307'd
   // to /sign-in and never see our content — effectively uncrawlable.
   // Served by app/robots.ts, app/sitemap.ts, app/opengraph-image.tsx.
