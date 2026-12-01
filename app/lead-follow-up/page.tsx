@@ -38,6 +38,8 @@ const mono = JetBrains_Mono({
 // real WhatsApp welcome template. Keep the n8n workflow published.
 const DEMO_FORM_URL = "https://duzman.app.n8n.cloud/form/lead-form";
 const SETUP_FEE = 149;
+// GHL calendar (Beststartbiz → "SwiftReach Setup Call", 20 min).
+const BOOKING_URL = "https://api.leadconnectorhq.com/widget/booking/GcMLVrkbuTkcMZ8goqos";
 
 export const metadata: Metadata = {
   title: "Instant WhatsApp replies for every lead",
@@ -61,9 +63,14 @@ export default function LeadFollowUpPage() {
             <Image src="/swiftreach-mark.png" alt="" width={32} height={32} className={s.logoMark} priority />
             SwiftReach
           </Link>
-          <Link className={s.navLink} href="/sign-in">
-            Sign in
-          </Link>
+          <nav className={s.navLinks}>
+            <a className={s.navLink} href={BOOKING_URL}>
+              Book a call
+            </a>
+            <Link className={s.navLink} href="/sign-in">
+              Sign in
+            </Link>
+          </nav>
         </header>
 
         <main className={s.hero}>
@@ -264,7 +271,10 @@ export default function LeadFollowUpPage() {
                 Then any paid SwiftReach plan below. API access, which powers instant lead replies,
                 starts on {PLANS.starter.name}.
               </p>
-              <Link className={`${s.btn} ${s.btnPrimary}`} href="/sign-up">Get started →</Link>
+              <a className={`${s.btn} ${s.btnPrimary}`} href={BOOKING_URL}>Book a setup call →</a>
+              <p className={s.fine}>
+                Free 20-minute call. Prefer to do it yourself? <Link href="/sign-up">Start free</Link>.
+              </p>
             </div>
           </div>
 
@@ -317,7 +327,7 @@ export default function LeadFollowUpPage() {
           <p className={s.lede}>Fill in the demo form with your own number and watch your phone.</p>
           <div className={s.btns}>
             <a className={`${s.btn} ${s.btnPrimary}`} href={DEMO_FORM_URL}>Try the live demo →</a>
-            <Link className={`${s.btn} ${s.btnGhost}`} href="/sign-up">Start free</Link>
+            <a className={`${s.btn} ${s.btnGhost}`} href={BOOKING_URL}>Book a setup call</a>
           </div>
         </div>
       </section>
